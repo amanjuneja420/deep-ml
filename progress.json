@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:15:34.850Z",
+  "generated_at": "2026-12-24T10:47:49.597Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -570,6 +570,58 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-24T10:15:34.003Z",
       "last_pushed_at": "2026-12-24T10:15:34.003Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-11-09T09:39:35.832Z",
+      "last_pushed_at": "2026-11-09T09:39:35.832Z",
+      "language": "python",
+      "lines": 11
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-11-09T09:44:37.353Z",
+      "last_pushed_at": "2026-11-09T09:44:37.353Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:how-much-stretch": {
+      "kind": "intuition",
+      "id": "how-much-stretch",
+      "title": "How much does it stretch?",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/how-much-stretch",
+      "path": "intuition/how-much-stretch-how-much-does-it-stretch",
+      "first_solved_at": "2026-11-09T11:35:53.971Z",
+      "last_pushed_at": "2026-11-09T11:35:53.971Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-11-09T11:38:20.957Z",
+      "last_pushed_at": "2026-11-09T11:38:20.957Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
