@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:40:37.758Z",
+  "generated_at": "2026-12-09T20:16:27.210Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -350,6 +350,19 @@
       "last_pushed_at": "2026-12-08T08:40:37.267Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:100": {
+      "kind": "problem",
+      "id": "100",
+      "title": "Implement the Softsign Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/100",
+      "path": "problems/0100-implement-the-softsign-activation-function",
+      "first_solved_at": "2026-12-09T20:16:25.952Z",
+      "last_pushed_at": "2026-12-09T20:16:25.952Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
