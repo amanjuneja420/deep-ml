@@ -10,7 +10,7 @@ def calculate_dot_product(vec1, vec2):
         The dot product of the two vectors.
     """
     sum = 0
-    for x,y in zip(vec1,vec2):
+    for x,y in zip(vec1,vec2,strict=True):
         sum = sum + x*y;
 
     return sum
