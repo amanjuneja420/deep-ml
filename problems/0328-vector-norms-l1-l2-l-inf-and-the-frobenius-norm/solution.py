@@ -40,7 +40,7 @@ def compute_norm(arr: np.ndarray, norm_type: str) -> float:
             for i in arr.flatten():
                 ans += (i*i)
             return math.sqrt(ans)
-            # return 
+            # return np.linalg.norm(arr,'fro')
         else:
             raise ValueError()
 
