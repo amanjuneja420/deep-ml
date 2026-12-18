@@ -36,7 +36,11 @@ def compute_norm(arr: np.ndarray, norm_type: str) -> float:
 
     elif norm_type == 'frobenius':
         if arr.ndim == 2:
-            return np.linalg.norm(arr,'fro')
+            ans = 0
+            for i in arr.flatten():
+                ans += (i*i)
+            return math.sqrt(ans)
+            # return 
         else:
             raise ValueError()
 
