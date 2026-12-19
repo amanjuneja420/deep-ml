@@ -20,4 +20,8 @@ def cosine_similarity(v1, v2):
     v1 = v1/mag(v1)
     v2 = v2/mag(v2)
 
-    return v1@v2
+    # return v1@v2
+    ans = 0.0
+    for i in range(len(v1)):
+        ans += v1[i]*v2[i]
+    return ans
