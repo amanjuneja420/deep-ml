@@ -18,8 +18,8 @@ def gradient_direction_magnitude(gradient: list) -> dict:
     dic['magnitude'] = mag
     vec = [0 for _ in range(len(gradient))]
     for i in range(len(gradient)):
-        if mag==0:
-            vec[i] = 0
+        if mag==0.0:
+            vec[i] = 0.0
         else:
             vec[i] = gradient[i]/mag
     dic['direction'] = vec
