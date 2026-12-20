@@ -1,8 +1,8 @@
 def matrixmul(a:list[list[int|float]],
               b:list[list[int|float]])-> list[list[int|float]]:
     
-    if a is [] or b is []:
-        return -1
+    if not a or not a[0] or not b or not b[0]:
+        raise ValueError("Empty matrix")
 
     a_row = len(a)
     a_col = len(a[0])
