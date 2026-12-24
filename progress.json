@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:39:52.969Z",
+  "generated_at": "2026-12-24T08:23:22.151Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -474,6 +474,17 @@
       "path": "math/0019-probability-fundamentals",
       "first_solved_at": "2026-12-23T09:39:52.254Z",
       "last_pushed_at": "2026-12-23T09:39:52.254Z"
+    },
+    "math:33": {
+      "kind": "math",
+      "id": "33",
+      "title": "Expectation and Variance Algebra",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/33",
+      "path": "math/0033-expectation-and-variance-algebra",
+      "first_solved_at": "2026-12-24T08:23:21.481Z",
+      "last_pushed_at": "2026-12-24T08:23:21.481Z"
     }
   }
 }
